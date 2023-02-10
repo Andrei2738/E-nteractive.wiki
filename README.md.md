@@ -11,6 +11,6 @@ Each level corresponds to a preschool subject, such as basic geometry, how to re
 We believe that **E-nteractive** helps to foster a love for learning and exploration in our young learners. We hope that this game will help kids to develop important skills that will benefit them in school and beyond. We also believe that by playing **E-nteractive**, kids can become more engaged in their environment and become more socially aware of the world around them.
 ***
 
-## Colaborators :man_technologist:
+## Colaborators
 <img width="100" alt="Screenshot 2023-02-10 at 17 48 58" src="https://user-images.githubusercontent.com/64041947/218135335-e22991a1-77c6-42b2-878c-724eff899c56.png"> `andrei` <img width="100" alt="Screenshot 2023-02-10 at 17 49 19" src="https://user-images.githubusercontent.com/64041947/218135479-1bd7b190-ae99-4e96-9c0e-a9214facb001.png"> `robert` <img width="100" alt="Screenshot 2023-02-10 at 17 48 37" src="https://user-images.githubusercontent.com/64041947/218135605-3359afb4-c712-443d-8ec6-8582d369690d.png"> `rita` 
 <img width="100" alt="Screenshot 2023-02-10 at 17 48 49" src="https://user-images.githubusercontent.com/64041947/218136227-bdac4472-b2c7-49c8-93ec-1a3fac853f66.png"> `bogdan`
