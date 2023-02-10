@@ -17,3 +17,7 @@ The team will use periodic iterations and distribute their work on sprints where
 
 ## Planning
 Before moving a new item from Backlog into the In progress section, we will prioritize features and bugs to be solved in the upcoming iteration. For new features, the team will create new issues and label them with Selected for development. This will include a checklist for the Development Done. The bugs, selected for development and feature requests assigned to a milestone will cover all the work that will be done in the upcoming sprint.
+
+## In review 
+
+## Definition of Done
