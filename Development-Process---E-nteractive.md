@@ -16,4 +16,4 @@ The game contains different levels which unfold by passing from one level to ano
 The team will use periodic iterations and distribute their work on sprints where each sprint runs across three work days. The team will meet on a daily basis to update each other and plan the next steps. The progress is documented both on Wiki GitHub and Trello. 
 
 ## Planning
-Before choosing a new item to be placed from Backlog into the Development section, the resolved items
+Before moving a new item from Backlog into the In progress section, we will prioritize features and bugs to be solved in the upcoming iteration. For new features, the team will create new issues and label them with Selected for development. This will include a checklist for the Development Done. The bugs, selected for development and feature requests assigned to a milestone will cover all the work that will be done in the upcoming sprint.
