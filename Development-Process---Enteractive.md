@@ -1,4 +1,4 @@
-## Roadmap
+## Game outline
 The team's target is to carry out the project in roughly 7 days.
  
 * The goal is to develop a game aimed for 5-7 yrs. old children (equivalent to pre-school level) and to adapt the requirements to their knowledge and capabilities
